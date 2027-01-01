@@ -1,0 +1,9 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="40" height="40" rx="10" fill="#0F1115"/>
+  <!-- Briefcase body -->
+  <rect x="7" y="15" width="26" height="17" rx="3.5" stroke="#F3F4F6" stroke-width="2.2" fill="none"/>
+  <!-- Briefcase handle -->
+  <path d="M15 15V12C15 10.8954 15.8954 10 17 10H23C24.1046 10 25 10.8954 25 12V15" stroke="#F3F4F6" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <!-- Forward arrow — teal accent -->
+  <path d="M16 23.5H23.5M23.5 23.5L21 21M23.5 23.5L21 26" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
